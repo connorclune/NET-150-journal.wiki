@@ -19,3 +19,7 @@ This lab was all about capturing ARP information via Wireshark and pinging multi
 **Lab 3.2 - Exploring Broadcast Domains:**
 
 Today, I captured pings using Wireshark and observed the source and destination MAC addresses of said pings. There were no commands used in the command prompt/terminal other than the 'ipconfig/ifconfig' and the 'ping _ip.address.goes.here_' commands. I ran into no issues with this lab, other than failing to ping my partners physical machine, but I then realized I needed to ping their VM.
+
+**Lab 4.1 - Observing ARP in Packet Tracer:**
+
+This lab was very simple today, as all I did was utilize Packet Tracer to assign IP addresses and Subnet Masks to devices and observe a MAC Table after the ARP process had taken place. The only commands used in this lab were the 'ping _ip.address.goes.here_' and 'arp -a' commands for Command Prompt and the 'show mac-address-table' command for CLI on the switch.
