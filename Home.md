@@ -55,3 +55,7 @@ This lab was a culmination of subnetting, routing tables, and defining static ro
 **Lab 10.1 - Packet Tracer RIP Lab:**
 
 A very short lab today, as we worked off either a downloaded premade lab or the previous lab worked on. We needed to use the CLI of the routers in order to assign RIPv2 for each router, allowing for dynamic routes to be enabled. To do this we enabled RIPv2 and individually assigned the networks that the router is directly linked to, for each router. We then had to inspect the RIP packets and analyze the contents, distinguishing all of the information in the RIP portion of the packets. 
+
+**Lab 10.2 - Packet Tracer More RIP Routes:**
+
+Also a very short lab, as today we were given an incomplete network wherein not every default gateway, IP address, and subnet mask were filled in, prompting us to fill in the missing pieces. Along with assigning those addresses and masks, we were also tasked with creating two VLAN databases for a switch, one for each of the laptops directly connected to it. These were titled "my first name" and "my last name" respectively, and were assigned each of the ports the laptops were connected to. Additionally, I had to ping three other PCs in different networks from the test machine, all went smoothly in the actual lab portion, but the file I was supposed to edit was incompatible with my current Packet Tracer version. I used a VM however, and downloaded the most recent Packet Tracer version, which allowed me to complete it.
